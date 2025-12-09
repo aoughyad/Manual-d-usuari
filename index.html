@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>manual d'usuari</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <img src="imatges/logo_aperture.png" alt="Logo Aperture Consulting">
+        <h1>Manual d'usuari</h1>
+        <strong><p>ElectroTech - Desenvolupat per Aperture Consulting</p></strong>
+    </header>
+    <main> 
+        <div id="nav">
+   <div class="titulonav">
+   Index
+   </div>
+   
+   <div class="cuerporec">
+   <ul>
+      <li><a href="#introduccio">1. Introducció al sistema</a></li>
+      <li><a href="#prestecs">2. Guia de préstecs</a></li>
+      <li><a href="#avaries">3. Guia d'avaries</a></li>
+      <li><a href="#dashboard">4. Dashboard</a></li>
+      <li><a href="#manteniment">5. Manteniment del sistema</a></li>
+   </ul>
+   </div>
+</div> 
+        <section id="introduccio">
+            <h2>1. Introducció al sistema</h2>
+                <details>
+                 <summary>Què és i per què existeix?</summary>
+                    <p>El sistema que hem dissenyat és una forma d’automatització de dades fet per rebre respostes de formularis vinculats per part dels treballadors i plenar automàticament informació al respecte.</p>
+                </details>
+                <details>
+                <summary>Qui pot utilitzar-lo?</summary>
+                <p>Aquest sistema serveix per organitzar els préstecs de MAQUINARI de TechnoPlay i tot el relacionat amb això.
+Aquest sistema és propietat de TechnoPlay i tot l’ús ha de ser autoritzat per ells</p>
+                </details>
+                <details>
+                <summary>Visió general de funcionalitats</summary>
+                <p>1. Assignar equips automàticament</p>
+                <p>2. Avisar quan no es retornen a temps</p>
+                <p>3. Anotar les avaries</p>
+                </details>
+        </section>
+    <section id="prestecs">
+            <h2>2. Guia de préstecs</h2>
+                <details>
+                 <summary>Com sol·licitar equips?</summary>
+                    <p>Per sol·licitar préstecs, heu d’anar a la pàgina web oficial i obrir el formulari de sol·licitud de préstecs a través de l’enllaç corresponent. Allà, heu de respondre a cada pregunta que hi ha.</p>
+                    <img src="imatges/foto1.png">
+                </details>
+                <details>
+                <summary>Com retornar equips?</summary>
+                <p>Quan tingueu que retornar l’equip, heu d’omplir el formulari de retornada d’equip a la web oficial i allà, empleneu el formulari (al menys tots els apartats obligatoris) amb l’informació del dispositiu.</p>
+               <img src="imatges/foto2.png">
+                </details>
+                <details>
+                <summary>Límits i restriccions</summary>
+                <p>1. No hi ha limits en el temps del prestec</p>
+                <p>2. Maxim 2 prestecs alhora per usuari</p>
+                <p>3. Si no apareix el teu codi d'usuari al formulari no pots demanar prestec</p>
+                </details>
+                <details>
+                <summary>Casos especials</summary>
+                <p>En cas de que necessiteu fer un préstec perquè el vostre vell equip s’ha avariat, podem deixar com a molt 4 dies més de préstec. Però no deixarem més temps.</p>
+                </details>
+    </section>
+    <section id="avaries">
+            <h2>3. Guia d'avaries</h2>
+                <details>
+                 <summary>Com notificar problemes?</summary>
+                    <p>Si teniu un dispositiu avariat en el vostre lloc, no dubteu en comentar-nos-lo a la web oficial a través del formulari de sistema d’avaries! Una vegada hem sigut notificats, revisarem la informació enviada.</p>
+                    <img src="imatges/foto3.png">
+                </details>
+                <details>
+                <summary>Què esperar després de notificar?</summary>
+                <p>Si l’informació està correcte, enviarem un correu electrònic indicant a on has d’anar a deixar l’equip avariat.</p>
+                </details>
+                <details>
+                <summary>Seguiment de reparacions</summary>
+                <p>Per ara, ens cal reparar els següents dispositius: RAT002, IMP002, POR007, TAB006, MOB005, CAM004 i RAT001.</p>
+                </details>
+    </section>
+    <section id="dashboard">
+            <h2>4. Dashboard</h2>
+                <details>
+                 <summary>Com interpretar els KPIs?</summary>
+                    <p>Els KPIs del dashboard estan separats per seccions: Inventari General, Préstecs, Avaries, Reparacions i Finalitzar Reparacions. A l’imatge d’aball es troben els KPIs currentment. Mostraré cada sector a continuació i com s’interpreten les dades.</p>
+                <img src="imatges/foto5.png">
+                <img src="imatges/foto6.png">
+                <img src="imatges/foto7.png">
+                <img src="imatges/foto8.png">
+                <img src="imatges/foto9.png">
+                </details>
+                <details>
+                <summary>Com utilitzar les pestanyes REPARACIONS?</summary>
+                <p>El dashboard facilita la visualització de les dades trobades a tots les fulls com ara reparacions.
+Aquest full té un total de 13 pestanyes, de les quals 8 són automàtiques. Com fer servir aquest full
+a partir dels camps manuals? Els has de fer servir depenent de les teves decisions, seleccionant o escrivint un valor sobre cada camp manual. Una vegada introduit això, els camps automàtics s’ompliran depenent del que has escollit afegint algun càlcul en el procés.</p>
+                <img src="imatges/foto10.png">
+                <p>Les columnes de la A a la E s’omplen amb les dades que els usuaris han introduit en el formulari. La columna G també pot ser emplenada a partir de dades de l’inventari.</p>   
+                </details>
+                <details>
+                <summary>Decisions que pot prendre</summary>
+                <p>Columna: Assignat_a</p>
+                <img src="imatges/foto11.png">
+                <p>Columna: Data d’inici</p>
+                <img src="imatges/foto12.png">
+                <p>Columna: Estat_reparació</p>
+                <img src="imatges/foto13.png">
+                <p>Columnes: Peces_necessàries i Observacions_tecnic</p>
+                <img src="imatges/foto14.png">
+                </details>
+    </section>
+    <section id="manteniment">
+            <h2>5. Manteniment del sistema</h2>
+                <details>
+                 <summary>Com afegir nous equips?</summary>
+                <p>Per afegir un equip nou, simplement heu d’anar a l’inventari general i posar les dades del nou equip abaix del tot.</p>
+                <img src="imatges/foto15.png">
+                </details>
+                <details>
+                <summary>Com actualitzar dades?</summary>
+                <p>Si voleu canviar les dades per si per exemple heu posat dades errònies ja sigui d’algun formulari o de l’inventari, escriviu a sobre de l’aparell amb dades errònies o busqueu a la pestanya del formulari corresponent i busqueu la vostra resposta i llavors, corregiu el que heu escrit malament (O replenar el formulari, però no ho recomanem). El nom de les pestanyes de formularis és similar al nom de cada un d’aquests formularis.</p>
+                </details>
+                <details>
+                <summary>Resolució de problemes comuns</summary>
+                <p>Si trobeu algún problema amb el sistema com per exemple, que una pestanya d’APROVACIONS_AUTO no funciona correctament, el que heu de fer es seleccionar una casella amb la formula be i arrosegar-la a la casella amb el error. I aixi es soluciona facilment el problema mes comu de l'excel.</p>
+                </details>
+    </section>          
+</body>
+</html>
